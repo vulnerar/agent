@@ -26,6 +26,7 @@ final class MailSubscriber
                 'mail',
                 [
                     'mail' => [
+                        'class' => $event->data['__laravel_mailable'] ?? $event->data['__laravel_notification'] ?? null,
                         'sender' => $address($envelope->getSender()),
                         'recipients' => array_map($address, $envelope->getRecipients()),
                         'subject' => $event->message->getSubject(),
