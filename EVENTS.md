@@ -87,6 +87,7 @@
 ## mail
 | Field  | Example  | Description  |
 |:---|:---|:---|
+| `mail.class`  | `App\Mail\Welcome`  | Mailable or notification class; `null` for raw mail  |
 | `mail.subject`  | `Welcome!`  | Mail subject  |
 | `mail.sender.name`  | `Example App`  | Envelope sender name  |
 | `mail.sender.email`  | `noreply@example.com`  | Envelope sender email address  |
